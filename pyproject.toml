@@ -1,0 +1,22 @@
+[project]
+name = "spark-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hrishikesh", email = "you@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.6.4",
+    "pandas>=2.2,<3",
+    "pyarrow>=25.0.1",
+    "pyspark==4.2.*",
+]
+
+[project.scripts]
+spark-lab = "spark_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
